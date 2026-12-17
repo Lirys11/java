@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Repeticiones</title>
+</head>
+<body>
+    <p><a href="../principalj.html">Volver al índice</a></p>
+    <script>
+        let primero = parseInt(prompt("Escribe el primer número"));
+        let segundo = parseInt(prompt("Escribe el segundo número"));
+
+        if (primero <= segundo)
+        {
+            for (let i = primero; i <= segundo; i++)
+            {
+                alert(i);
+            }
+        }
+        else
+        {
+            for (let i = primero; i >= segundo; i--)
+            {
+                alert(i);
+            }
+        }
+    </script>
+</body>
+</html>

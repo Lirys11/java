@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Ejercicios de JavaScript</title>
+
+    </head>
+<body>
+
+    <header>
+        <h1>Ejercicios de JavaScript</h1>
+        <p class="sub">Elige un ejercicio para verlo</p>
+    </header>
+
+    <nav>
+        <a class="boton c1" href="Ejercicio1/saludo_js.html"> 
+            Ejercicio 1: Saludo
+        </a>
+        <a class="boton c2" href="Ejercicio2/operaciones_js.html">
+           Ejercicio 2: Operaciones
+        </a>
+        <a class="boton c3" href="Ejercicio3/notaBasica_js.html">
+            Ejercicio 3: Nota básica
+        </a>
+        <a class="boton c4" href="Ejercicio4/notaNomina1_js.html">
+            Ejercicio 4: Nota nominal
+        </a>
+        <a class="boton c5" href="Ejercicio5/repeticiones_js.html">
+            Ejercicio 5: Repeticiones
+        </a>
+    </nav>
+
+    <footer>Laura</footer>
+</body>
+
+   
+   <style>
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem 1rem;
+            font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+            color: #fff;
+            background: linear-gradient(135deg, #1b1464, #7b2ff7 55%, #f107a3);
+            overflow-x: hidden;
+            position: relative;
+        }
+
+
+        header { text-align: center; margin-bottom: 2rem; position: relative; }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2rem, 6vw, 3.2rem);
+            text-shadow: 0 4px 0 rgba(0, 0, 0, 0.25);
+        }
+
+        .sub {
+            margin: 0.5rem 0 0;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            width: 100%;
+            max-width: 26rem;
+            position: relative;
+        }
+
+        .boton {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 0.9rem 1.2rem;
+            border-radius: 16px;
+            color: #222;
+            text-decoration: none;
+            font-size: 1.15rem;
+            font-weight: bold;
+            box-shadow: 0 6px 0 rgba(0, 0, 0, 0.3);
+            transition: transform 0.15s, box-shadow 0.15s;
+        }
+        
+        .boton:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+        .c1 { background: #ffd23f; }
+        .c2 { background: #3bceac; }
+        .c3 { background: #ff7b9c; }
+        .c4 { background: #7bdff2; }
+        .c5 { background: #b2f7a1; }
+
+        footer {
+            margin-top: 2rem;
+            font-family: Consolas, "Courier New", monospace;
+            opacity: 0.75;
+            position: relative;
+        }
+
+    </style>
+</html>
